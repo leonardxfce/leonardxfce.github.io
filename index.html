@@ -161,11 +161,25 @@
             <a href="resume.pdf">Resume</a>
             <a href="https://github.com/leonardxfce">GitHub</a>
             <a href="https://www.linkedin.com/in/leonardoaraoz">LinkedIn</a>
-            <a href="mailto:leonardo.araoz.dev@gmail.com">Email</a>
+            <a
+              href="https://www.linkedin.com/in/leonardoaraoz"
+              id="email-link"
+              rel="nofollow"
+              >Email</a
+            >
           </nav>
         </header>
       </div>
     </main>
+    <script>
+      (function () {
+        var link = document.getElementById("email-link");
+        if (!link) return;
+        var user = ["leonardo", "araoz", "dev"].join(".");
+        var domain = ["gmail", "com"].join(".");
+        link.href = "mailto:" + user + "@" + domain;
+      })();
+    </script>
   </body>
   <style>
     * {
